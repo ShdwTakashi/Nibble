@@ -1,0 +1,24 @@
+{
+  "name": "nibble",
+  "version": "1.0.0",
+  "description": "A Quick Discord bot to simply reply when i'm away",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ShdwTakashi/Nibble.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ShdwTakashi/Nibble/issues"
+  },
+  "homepage": "https://github.com/ShdwTakashi/Nibble#readme",
+  "dependencies": {
+    "discord.js": "^14.26.5",
+    "dotenv": "^17.4.2",
+    "node-schedule": "^2.1.1"
+  }
+}
